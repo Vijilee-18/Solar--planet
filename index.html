@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solar System Table</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+    background:linear-gradient(135deg,#000428,#004e92);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:40px 20px;
+    color:white;
+}
+
+h1{
+    font-size:3rem;
+    letter-spacing:4px;
+    color:#ffd700;
+    text-shadow:0 0 20px #ffd700;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#e0e0e0;
+    text-align:center;
+    margin-bottom:30px;
+    font-weight:300;
+}
+
+table{
+    width:90%;
+    max-width:1000px;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 30px rgba(255,255,255,0.15);
+}
+
+th{
+    background:rgba(255,215,0,0.2);
+    color:#ffd700;
+    padding:15px;
+    font-size:18px;
+    text-transform:uppercase;
+}
+
+td{
+    padding:14px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+tr:nth-child(even){
+    background:rgba(255,255,255,0.05);
+}
+
+tr:hover{
+    background:rgba(255,215,0,0.15);
+    transform:scale(1.01);
+    transition:0.3s;
+}
+</style>
+
+</head>
+<body>
+
+<h1>SOLAR SYSTEM</h1>
+
+<h2>
+    Data about the planets of our solar system<br>
+    (Source: NASA's Planetary Fact Sheet - Metric)
+</h2>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Diameter (km)</th>
+        <th>Length of Day (hours)</th>
+        <th>Mean Temperature (°C)</th>
+        <th>Number of Moons</th>
+    </tr>
+
+    <tr><td>Mercury</td><td>4,879</td><td>4222.6</td><td>167</td><td>0</td></tr>
+    <tr><td>Venus</td><td>12,104</td><td>2802.0</td><td>464</td><td>0</td></tr>
+    <tr><td>Earth</td><td>12,756</td><td>24.0</td><td>15</td><td>1</td></tr>
+    <tr><td>Mars</td><td>6,792</td><td>24.7</td><td>-65</td><td>2</td></tr>
+    <tr><td>Jupiter</td><td>142,984</td><td>9.9</td><td>-110</td><td>67</td></tr>
+    <tr><td>Saturn</td><td>120,536</td><td>10.7</td><td>-140</td><td>62</td></tr>
+    <tr><td>Uranus</td><td>51,118</td><td>17.2</td><td>-195</td><td>27</td></tr>
+    <tr><td>Neptune</td><td>49,528</td><td>16.1</td><td>-200</td><td>14</td></tr>
+    <tr><td>Pluto</td><td>2,370</td><td>153.3</td><td>-225</td><td>5</td></tr>
+</table>
+
+</body>
+</html>
